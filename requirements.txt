@@ -1,0 +1,15 @@
+# Data Manipulation & Progress bars
+pandas
+numpy
+tqdm
+
+# Machine Learning & Classic NLP
+scikit-learn
+rank_bm25
+
+# Deep Learning & Embeddings
+torch
+sentence-transformers
+
+# Visualization
+matplotlib
